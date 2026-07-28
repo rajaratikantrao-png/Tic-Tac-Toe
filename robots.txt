@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rajaratikantrao-png.github.io/Tic-Tac-Toe/sitemap.xml
