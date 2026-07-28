@@ -4,7 +4,7 @@ A responsive Tic Tac Toe game built using HTML, CSS, and JavaScript.
 
 🎮 Live Demo
 
-https://rajarajtikantrao-png.github.io/Tic-Tac-Toe/
+https://rajaratikantrao-png.github.io/Tic-Tac-Toe/
 
 🛠️ Technologies Used
 
